@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BabyDiary — ochrana osobných údajov</title>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:28px 20px;line-height:1.65;color:#1f2933;background:#fffbf7}
+  h1,h2{color:#0f766e} a{color:#0f766e}
+  .muted{color:#52605c;font-size:.95rem}
+</style>
+</head>
+<body>
+<h1>Zásady ochrany osobných údajov — BabyDiary</h1>
+<p class="muted">Dátum účinnosti: 13. 12. 2026</p>
+<p>BabyDiary je súkromný denník bábätka pre Android. Aplikácia je navrhnutá tak, aby údaje zostali v zariadení používateľa.</p>
+<h2>Kto spracúva údaje</h2>
+<p>Aplikáciu vyvíja a prevádzkuje autor aplikácie BabyDiary. Kontakt: <strong>tomas.krajcoviech@gmail.com</strong>.</p>
+<h2>Aké údaje aplikácia ukladá</h2>
+<ul>
+<li>meno dieťaťa, dátum narodenia a pohlavie,</li>
+<li>záznamy o kŕmení, plienkach, spánku, raste, zdraví, očkovaní, kúpaní a zúbkoch,</li>
+<li>poznámky a splnené míľniky,</li>
+<li>miestny názov účtu a odtlačok hesla (PBKDF2) — nie samotné heslo.</li>
+</ul>
+<p>Tieto údaje sa neposielajú na server prevádzkovateľa. Databáza je v súkromnom úložisku aplikácie a je šifrovaná SQLCipher. Kľúč je chránený Android Keystore.</p>
+<h2>Voliteľná AI (Ollama Cloud)</h2>
+<p>AI je vypnutá, kým používateľ neuloží API kľúč a model. Pri stlačení „Analyzovať pomocou AI“ sa na <code>ollama.com</code> odošle:</p>
+<ul>
+<li>súhrn za posledných 7 dní a dnešok (počty kŕmení, plienok, spánok, mlieko),</li>
+<li>posledných 6 zdravotných záznamov (teplota, poznámka),</li>
+<li>5 očkovaní,</li>
+<li>8 posledných poznámok skrátených na 240 znakov,</li>
+<li>posledné 3 merania rastu,</li>
+<li>vek a dátum narodenia dieťaťa (bez mena).</li>
+</ul>
+<p>Aplikácia neposiela zvuk, celú databázu ani API kľúč. Nepoužíva hlasové diktovanie ani mikrofón.</p>
+<h2>Zálohy</h2>
+<p>Zálohu vytvára používateľ manuálne cez systémový výber súboru. Súbor JSON obsahuje údaje denníka v čitateľnej podobe. Používateľ je zodpovedný za jeho bezpečné uloženie. Aplikácia zálohy automaticky neposiela nikam.</p>
+<h2>Biometria</h2>
+<p>Ak je povolené biometrické odomykanie, aplikácia použije systémovú biometrickú službu Androidu. Biometrické údaje zostávajú v zariadení a aplikácia k nim nemá prístup.</p>
+<h2>Doba uchovávania a vymazanie</h2>
+<p>Údaje zostávajú v zariadení, kým ich používateľ neodstráni v Nastaveniach („Vymazať účet a všetky dáta“), prípadne kým aplikáciu neodinstaluje. Manuálne zálohy zostávajú na mieste, ktoré si používateľ zvolil. Prevádzkovateľ nemá kópiu údajov na serveri.</p>
+<h2>Deti</h2>
+<p>Aplikácia je určená rodičom a zákonným zástupcom, nie deťom. Údaje o dieťati zapisuje dospelý používateľ.</p>
+<h2>Zdravotné informácie</h2>
+<p>BabyDiary je denník a vzdelávacia pomôcka, nie zdravotnícka pomôcka ani diagnostický nástroj. Obsah aplikácie nenahrádza vyšetrenie alebo radu pediatra.</p>
+<h2>Zmeny</h2>
+<p>Tieto zásady môžu byť aktualizované pri zmene funkcií aplikácie. Aktuálna verzia bude zverejnená na tejto adrese.</p>
+<p><a href="en.html">English version</a></p>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BabyDiary — Privacy Policy</title>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:28px 20px;line-height:1.65;color:#1f2933;background:#fffbf7}
+  h1,h2{color:#0f766e} a{color:#0f766e}
+  .muted{color:#52605c;font-size:.95rem}
+</style>
+</head>
+<body>
+<h1>Privacy Policy — BabyDiary</h1>
+<p class="muted">Effective date: 13 December 2026</p>
+<p>BabyDiary is a private baby diary for Android. The app is designed so that data stays on the user's device.</p>
+<h2>Who processes the data</h2>
+<p>The app is developed and operated by the author of BabyDiary. Contact: <strong>tomas.krajcoviech@gmail.com</strong>.</p>
+<h2>What data the app stores</h2>
+<ul>
+<li>the child's name, date of birth and sex,</li>
+<li>records about feeding, nappies, sleep, growth, health, vaccination, bathing and teeth,</li>
+<li>notes and completed milestones,</li>
+<li>the local account name and password hash (PBKDF2) — not the password itself.</li>
+</ul>
+<p>This data is not sent to the controller's server. The database is stored in the app's private storage and encrypted with SQLCipher. The key is protected by Android Keystore.</p>
+<h2>Optional AI (Ollama Cloud)</h2>
+<p>AI is disabled until the user saves an API key and model. When the user presses "Analyze with AI", the following is sent to <code>ollama.com</code>:</p>
+<ul>
+<li>a summary of the last 7 days and today (feeding, nappy, sleep and milk counts),</li>
+<li>the last 6 health records (temperature, note),</li>
+<li>5 vaccinations,</li>
+<li>the last 8 notes shortened to 240 characters,</li>
+<li>the last 3 growth measurements,</li>
+<li>the child's age and date of birth (without the name).</li>
+</ul>
+<p>The app does not send audio, the full database or the API key. It does not use voice dictation or the microphone. Ollama processes this data under its own rules. The app does not store the AI answer on a server; it displays it on the phone. The API key is encrypted with Android Keystore and is not shown in full in the user interface. AI can be disabled at any time by removing the key in Settings.</p>
+<h2>Voluntary support via Ko-fi</h2>
+<p>The app contains a link for voluntary support through Ko-fi (<code>ko-fi.com/babydiary</code>). The link opens in an external browser. The app does not process payments, does not store payment details and provides no features or benefits in exchange for a contribution. Payment details are processed by Ko-fi and the selected payment provider (Stripe or PayPal) under their own rules.</p>
+<h2>Backups</h2>
+<p>The user creates a backup manually through the system file picker. The JSON file contains diary data in readable form. The user is responsible for storing it safely. The app does not send backups anywhere automatically.</p>
+<h2>Biometrics</h2>
+<p>If biometric unlocking is enabled, the app uses Android's system biometric service. Biometric data stays on the device and the app has no access to it.</p>
+<h2>Retention</h2>
+<p>Data remains on the device until the user deletes it in Settings ("Delete account and all data") or uninstalls the app. Manual backups remain in the location chosen by the user.</p>
+<h2>Children</h2>
+<p>The app is intended for parents and legal guardians, not for children. An adult user enters the child's data.</p>
+<h2>Health information</h2>
+<p>BabyDiary is a diary and educational aid, not a medical device or diagnostic tool. Its content does not replace an examination or a paediatrician's advice.</p>
+<h2>Changes</h2>
+<p>This policy may be updated when the app's features change. The current version will be published at this address.</p>
+<p><a href="index.html">Slovenská verzia</a></p>
+</body>
+</html>
